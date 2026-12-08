@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#ea580c"/><path d="M16 24 32 16 48 24 48 42 32 50 16 42Z" fill="#fff"/><path d="M16 24 32 32 48 24M32 32V50" stroke="#ea580c" stroke-width="3" fill="none"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="15" fill="#ea580c"/>
+  <!-- isometric cube -->
+  <path d="M30 8 50 18 30 28 10 18Z" fill="#ffedd5"/>
+  <path d="M10 18 30 28V50L10 40Z" fill="#fb923c"/>
+  <path d="M50 18 30 28V50L50 40Z" fill="#fffaf3"/>
+  <path d="M30 8 50 18V40L30 50 10 40V18ZM10 18 30 28 50 18M30 28V50" fill="none" stroke="#7c2d12" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- clock badge -->
+  <circle cx="46" cy="46" r="13" fill="#fff" stroke="#7c2d12" stroke-width="3"/>
+  <path d="M46 38.5V46L51 49" fill="none" stroke="#ea580c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
